@@ -325,19 +325,19 @@ const main = (config) => {
 
     "网络检测": "Network-test.png",
 
-    //"Netflix": "Netflix.png",
+    "Netflix": "Netflix.png",
 
-    //"Spotify": "Spotify.png",
+    "Spotify": "Spotify.png",
 
-    //"Steam": "Steam.png",
+    "Steam": "Steam.png",
 
     "Telegram": "Telegram.png",
 
     "TikTok": "TikTok.png",
 
-    //"Apple": "Apple.png",
+    "Apple": "Apple.png",
 
-    //"Microsoft": "Microsoft.png",
+    "Microsoft": "Microsoft.png",
 
     "香港": "Hong_Kong.png",
 
@@ -1335,19 +1335,19 @@ const main = (config) => {
 
     createBusinessGroup("GitHub"),
 
-    //createBusinessGroup("Netflix"),
+    createBusinessGroup("Netflix"),
 
-    //createBusinessGroup("Spotify"),
+    createBusinessGroup("Spotify"),
 
-    //createBusinessGroup("Steam"),
+    createBusinessGroup("Steam"),
 
     createBusinessGroup("Telegram"),
 
     createBusinessGroup("TikTok"),
 
-    //createBusinessGroup("Apple"),
+    createBusinessGroup("Apple"),
 
-    //createBusinessGroup("Microsoft"),
+    createBusinessGroup("Microsoft"),
 
     createBusinessGroup("网络检测")
 
