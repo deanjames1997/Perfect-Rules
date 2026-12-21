@@ -325,19 +325,19 @@ const main = (config) => {
 
     "网络检测": "Network-test.png",
 
-    "Netflix": "Netflix.png",
+    //"Netflix": "Netflix.png",
 
-    "Spotify": "Spotify.png",
+    //"Spotify": "Spotify.png",
 
-    "Steam": "Steam.png",
+    //"Steam": "Steam.png",
 
     "Telegram": "Telegram.png",
 
     "TikTok": "TikTok.png",
 
-    "Apple": "Apple.png",
+    //"Apple": "Apple.png",
 
-    "Microsoft": "Microsoft.png",
+    //"Microsoft": "Microsoft.png",
 
     "香港": "Hong_Kong.png",
 
@@ -391,19 +391,19 @@ const main = (config) => {
 
     "网络检测": true,
 
-    "Netflix": true,
+    //"Netflix": true,
 
-    "Spotify": true,
+    //"Spotify": true,
 
-    "Steam": true,
+    //"Steam": true,
 
     "Telegram": true,
 
     "TikTok": true,
 
-    "Apple": true,
+    //"Apple": true,
 
-    "Microsoft": true,
+    //"Microsoft": true,
 
     "香港": true,
 
