@@ -1275,11 +1275,11 @@ const main = (config) => {
     // Private / LAN
     // --------------------------------------------------------------
 
-    //"DOMAIN-SUFFIX,lan,DIRECT",
+    "DOMAIN-SUFFIX,lan,DIRECT",
 
-    //"DOMAIN-SUFFIX,local,DIRECT",
+    "DOMAIN-SUFFIX,local,DIRECT",
 
-    //"DOMAIN-SUFFIX,localhost,DIRECT",
+    "DOMAIN-SUFFIX,localhost,DIRECT",
 
     "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
 
