@@ -391,19 +391,19 @@ const main = (config) => {
 
     "网络检测": true,
 
-    //"Netflix": true,
+    "Netflix": false,
 
-    //"Spotify": true,
+    "Spotify": false,
 
-    //"Steam": true,
+    "Steam": false,
 
     "Telegram": true,
 
     "TikTok": true,
 
-    //"Apple": true,
+    "Apple": false,
 
-    //"Microsoft": true,
+    "Microsoft": false,
 
     "香港": true,
 
@@ -915,14 +915,14 @@ const main = (config) => {
     "GitHub":
       createRuleProvider("github.yaml"),
 
-    //"Netflix":
-      //createRuleProvider("netflix.yaml"),
+    "Netflix":
+      createRuleProvider("netflix.yaml"),
 
-    //"Spotify":
-      //createRuleProvider("spotify.yaml"),
+    "Spotify":
+      createRuleProvider("spotify.yaml"),
 
-    //"Steam":
-      //createRuleProvider("steam.yaml"),
+    "Steam":
+      createRuleProvider("steam.yaml"),
 
     "Telegram":
       createRuleProvider("telegram.yaml"),
@@ -930,11 +930,11 @@ const main = (config) => {
     "TikTok":
       createRuleProvider("tiktok.yaml"),
 
-    //"Apple":
-      //createRuleProvider("apple.yaml"),
+    "Apple":
+      createRuleProvider("apple.yaml"),
 
-    //"Microsoft":
-      //createRuleProvider("microsoft.yaml"),
+    "Microsoft":
+      createRuleProvider("microsoft.yaml"),
 
     "NetworkTest":
       createRuleProvider("network-test.yaml")
