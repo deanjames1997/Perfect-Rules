@@ -391,19 +391,19 @@ const main = (config) => {
 
     "网络检测": true,
 
-    "Netflix": false,
+    "Netflix": true,
 
-    "Spotify": false,
+    "Spotify": true,
 
-    "Steam": false,
+    "Steam": true,
 
     "Telegram": true,
 
     "TikTok": true,
 
-    "Apple": false,
+    "Apple": true,
 
-    "Microsoft": false,
+    "Microsoft": true,
 
     "香港": true,
 
@@ -915,14 +915,14 @@ const main = (config) => {
     "GitHub":
       createRuleProvider("github.yaml"),
 
-    "Netflix":
-      createRuleProvider("netflix.yaml"),
+    //"Netflix":
+      //createRuleProvider("netflix.yaml"),
 
-    "Spotify":
-      createRuleProvider("spotify.yaml"),
+    //"Spotify":
+      //createRuleProvider("spotify.yaml"),
 
-    "Steam":
-      createRuleProvider("steam.yaml"),
+    //"Steam":
+      //createRuleProvider("steam.yaml"),
 
     "Telegram":
       createRuleProvider("telegram.yaml"),
@@ -930,11 +930,11 @@ const main = (config) => {
     "TikTok":
       createRuleProvider("tiktok.yaml"),
 
-    "Apple":
-      createRuleProvider("apple.yaml"),
+    //"Apple":
+      //createRuleProvider("apple.yaml"),
 
-    "Microsoft":
-      createRuleProvider("microsoft.yaml"),
+    //"Microsoft":
+      //createRuleProvider("microsoft.yaml"),
 
     "NetworkTest":
       createRuleProvider("network-test.yaml")
@@ -1335,19 +1335,19 @@ const main = (config) => {
 
     createBusinessGroup("GitHub"),
 
-    createBusinessGroup("Netflix"),
+    //createBusinessGroup("Netflix"),
 
-    createBusinessGroup("Spotify"),
+    //createBusinessGroup("Spotify"),
 
-    createBusinessGroup("Steam"),
+    //createBusinessGroup("Steam"),
 
     createBusinessGroup("Telegram"),
 
     createBusinessGroup("TikTok"),
 
-    createBusinessGroup("Apple"),
+    //createBusinessGroup("Apple"),
 
-    createBusinessGroup("Microsoft"),
+    //createBusinessGroup("Microsoft"),
 
     createBusinessGroup("网络检测")
 
@@ -1471,21 +1471,21 @@ const main = (config) => {
     // Netflix
     // --------------------------------------------------------------
 
-    "RULE-SET,Netflix,Netflix",
+    //"RULE-SET,Netflix,Netflix",
 
 
     // --------------------------------------------------------------
     // Spotify
     // --------------------------------------------------------------
 
-    "RULE-SET,Spotify,Spotify",
+    //"RULE-SET,Spotify,Spotify",
 
 
     // --------------------------------------------------------------
     // Steam
     // --------------------------------------------------------------
 
-    "RULE-SET,Steam,Steam",
+    //"RULE-SET,Steam,Steam",
 
 
     // --------------------------------------------------------------
@@ -1506,14 +1506,14 @@ const main = (config) => {
     // Apple
     // --------------------------------------------------------------
 
-    "RULE-SET,Apple,Apple",
+    //"RULE-SET,Apple,Apple",
 
 
     // --------------------------------------------------------------
     // Microsoft
     // --------------------------------------------------------------
 
-    "RULE-SET,Microsoft,Microsoft",
+    //"RULE-SET,Microsoft,Microsoft",
 
 
     // --------------------------------------------------------------
