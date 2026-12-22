@@ -1438,6 +1438,11 @@ config["proxy-groups"] =
     //"RULE-SET,Microsoft,Microsoft",
 
 
+//测 IP / 防 cn 误伤（在 GEOSITE,cn 前）
+"DOMAIN-SUFFIX,browserleaks.com,一键代理",
+"DOMAIN-SUFFIX,ip.sb,一键代理",
+"DOMAIN-SUFFIX,ifconfig.me,一键代理",
+
     // --------------------------------------------------------------
     // Private
     // --------------------------------------------------------------
