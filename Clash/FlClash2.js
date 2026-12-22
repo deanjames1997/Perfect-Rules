@@ -663,6 +663,8 @@ const main = (config) => {
   // 17. Convert airport Auto-Select groups to URL-Test
   // ================================================================
 
+  const autoSelectGroups = [];
+  
   preservedGroups.forEach((group) => {
 
     if (!group || !group.name) {
@@ -673,7 +675,7 @@ const main = (config) => {
     if (!isAutoSelectGroup(group.name)) {
       return;
     }
-
+    
 
     group.type = "url-test";
 
@@ -699,6 +701,9 @@ const main = (config) => {
     delete group["disable-udp"];
 
     delete group["strategy"];
+
+    
+    preservedGroups.push(group);
 
   });
 
@@ -1146,12 +1151,16 @@ const main = (config) => {
     // "proxies": availableRegions.slice()   // 只有香港/日本/美国等，不含「国内直连」
 
     // 只有香港/日本/美国等，不含「国内直连」，增加 机场的自动选择
-    "proxies": [
-        ...finalPreservedGroups
-        .filter(group => isAutoSelectGroup(group.name))
-        .map(group => group.name),
-        ...availableRegions
-    ]
+    // "proxies": [
+    //     ...finalPreservedGroups
+    //     .filter(group => isAutoSelectGroup(group.name))
+    //     .map(group => group.name),
+    //     ...availableRegions
+    // ]
+     "proxies": [
+          ...autoSelectGroups,
+          ...availableRegions
+      ]
   };
 
 
@@ -1186,10 +1195,15 @@ const main = (config) => {
       // "proxies": availableRegions.slice()   // 只有香港/日本/美国等，不含「国内直连」
 
     // 只有香港/日本/美国等，不含「国内直连」，增加 机场的自动选择
-      "proxies": [
-          ...finalPreservedGroups
-          .filter(group => isAutoSelectGroup(group.name))
-          .map(group => group.name),
+      // "proxies": [
+      //     ...finalPreservedGroups
+      //     .filter(group => isAutoSelectGroup(group.name))
+      //     .map(group => group.name),
+      //     ...availableRegions
+      // ]
+
+       "proxies": [
+          ...autoSelectGroups,
           ...availableRegions
       ]
     };
