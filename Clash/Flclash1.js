@@ -887,30 +887,30 @@ const main = (config) => {
       /San\s*Jose/i,
       /New\s*York/i
 
-    ],
-
-
-    "加拿大": [
-
-      /加拿大/i,
-      /Canada/i,
-      /Toronto/i,
-      /Vancouver/i,
-      /Montreal/i
-
-    ],
-
-
-    "英国": [
-
-      /英国/i,
-      /UK/i,
-      /United\s*Kingdom/i,
-      /England/i,
-      /London/i,
-      /Manchester/i
-
     ]
+
+
+   // "加拿大": [
+
+   //   /加拿大/i,
+    //  /Canada/i,
+   //   /Toronto/i,
+   //   /Vancouver/i,
+    //  /Montreal/i
+
+  //  ],
+
+
+    //"英国": [
+
+    //  /英国/i,
+    //  /UK/i,
+   //   /United\s*Kingdom/i,
+  //    /England/i,
+    //  /London/i,
+    //  /Manchester/i
+
+   // ]
 
   };
 
@@ -967,9 +967,9 @@ const main = (config) => {
 
     "美国": [],
 
-    "加拿大": [],
+   // "加拿大": [],
 
-    "英国": [],
+   // "英国": [],
 
     "其他地区": []
 
@@ -1012,9 +1012,9 @@ const main = (config) => {
 
     "美国",
 
-    "加拿大",
+   // "加拿大",
 
-    "英国",
+  //  "英国",
 
     "其他地区"
 
@@ -1191,7 +1191,7 @@ const main = (config) => {
 
     createBusinessGroup("Google"),
 
-    createBusinessGroup("GitHub"),
+  //  createBusinessGroup("GitHub"),
 
     //createBusinessGroup("Netflix"),
 
@@ -1199,7 +1199,7 @@ const main = (config) => {
 
     //createBusinessGroup("Steam"),
 
-    createBusinessGroup("Telegram"),
+  //  createBusinessGroup("Telegram"),
 
     createBusinessGroup("TikTok"),
 
@@ -1207,7 +1207,7 @@ const main = (config) => {
 
     //createBusinessGroup("Microsoft"),
 
-    createBusinessGroup("网络检测")
+    //createBusinessGroup("网络检测")
 
   ];
 
@@ -1304,7 +1304,7 @@ config["proxy-groups"] =
     // Network Test
     // --------------------------------------------------------------
 
-    "RULE-SET,NetworkTest,网络检测",
+ //   "RULE-SET,NetworkTest,网络检测",
 
 
     // --------------------------------------------------------------
@@ -1332,7 +1332,7 @@ config["proxy-groups"] =
     // GitHub
     // --------------------------------------------------------------
 
-    "RULE-SET,GitHub,GitHub",
+  //  "RULE-SET,GitHub,GitHub",
 
 
     // --------------------------------------------------------------
@@ -1360,7 +1360,7 @@ config["proxy-groups"] =
     // Telegram
     // --------------------------------------------------------------
 
-    "RULE-SET,Telegram,Telegram",
+  //  "RULE-SET,Telegram,Telegram",
 
 
     // --------------------------------------------------------------
