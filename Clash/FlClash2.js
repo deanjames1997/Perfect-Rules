@@ -1197,11 +1197,11 @@ if (proxyNames.length > 0) {
 
       "type": "select",
 
-      "proxies":
-        availableRegions.concat([
-          "国内直连"
-        ])
-
+      //"proxies":
+      //  availableRegions.concat([
+      //    "国内直连"
+      //  ])
+      "proxies": availableRegions.slice()   // 只有香港/日本/美国等，不含「国内直连」
     };
 
 
