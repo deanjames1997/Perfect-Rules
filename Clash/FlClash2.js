@@ -180,7 +180,7 @@ const main = (config) => {
     
     "YouTube": "YouTube.png",
 
-    "Google": "Google.png",
+    "国际常用": "Google.png",
 
     "GitHub": "GitHub.png",
 
