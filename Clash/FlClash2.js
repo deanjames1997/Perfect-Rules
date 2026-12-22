@@ -1101,7 +1101,7 @@ if (proxyNames.length > 0) {
   const allRegionGroup = {
     "name": "全部地区",
     "type": "url-test",
-    //"proxies": proxyNames.slice(),   // 机场全部节点
+    "proxies": proxyNames.slice(),   // 机场全部节点
     "url": "https://www.gstatic.com/generate_204",
     "interval": 300,                 // 每 5 分钟测一次
     "timeout": 5000,
