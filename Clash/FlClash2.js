@@ -681,8 +681,8 @@ const main = (config) => {
 
     group.type = "url-test";
 
-    group.proxies =
-      proxyNames.slice();
+    //group.proxies =
+    //  proxyNames.slice();
 
     group.url =
       "https://www.gstatic.com/generate_204";
