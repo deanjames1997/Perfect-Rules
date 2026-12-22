@@ -209,9 +209,9 @@ const main = (config) => {
 
     "美国": "United_States.png",
 
-    "加拿大": "Canada.png",
+    "加拿大": "Other.png",
 
-    "英国": "England.png",
+    "英国": "Other.png",
 
     "其他地区": "Other.png"
 
