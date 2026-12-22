@@ -1379,6 +1379,7 @@ config["proxy-groups"] =
     "RULE-SET,GitHub,国际常用",
     "RULE-SET,Steam,国际常用",
     "RULE-SET,Telegram,国际常用",
+    "GEOIP,telegram,国际常用,no-resolve",
     "RULE-SET,Microsoft,国际常用",
     "RULE-SET,Apple,国际常用",
     // --------------------------------------------------------------
