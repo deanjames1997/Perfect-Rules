@@ -216,7 +216,7 @@ const main = (config) => {
 
     "英国": "Other.png",
     
-    "全部地区": "Other.png", 
+    // "全部地区": "Other.png", 
     
     "其他地区": "Other.png"
 
