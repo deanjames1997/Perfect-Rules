@@ -703,7 +703,7 @@ const main = (config) => {
     delete group["strategy"];
 
     
-    preservedGroups.push(group);
+    autoSelectGroups.push(group);
 
   });
 
