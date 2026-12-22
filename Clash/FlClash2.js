@@ -703,7 +703,7 @@ const main = (config) => {
     delete group["strategy"];
 
     
-    autoSelectGroups.push(group);
+    autoSelectGroups.push(group.name);
 
   });
 
@@ -1158,7 +1158,7 @@ const main = (config) => {
     //     ...availableRegions
     // ]
      "proxies": [
-          ...autoSelectGroups.map(group => group.name),
+          ...autoSelectGroups,
           ...availableRegions
       ]
   };
@@ -1203,7 +1203,7 @@ const main = (config) => {
       // ]
 
        "proxies": [
-          ...autoSelectGroups.map(group => group.name),
+          ...autoSelectGroups,
           ...availableRegions
       ]
     };
