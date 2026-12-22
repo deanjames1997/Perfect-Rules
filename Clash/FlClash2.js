@@ -1158,7 +1158,7 @@ const main = (config) => {
     //     ...availableRegions
     // ]
      "proxies": [
-          ...autoSelectGroups,
+          ...autoSelectGroups.map(group => group.name),
           ...availableRegions
       ]
   };
@@ -1203,7 +1203,7 @@ const main = (config) => {
       // ]
 
        "proxies": [
-          ...autoSelectGroups,
+          ...autoSelectGroups.map(group => group.name),
           ...availableRegions
       ]
     };
