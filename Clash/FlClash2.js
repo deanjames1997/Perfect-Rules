@@ -782,8 +782,8 @@ const main = (config) => {
     "Google":
       createRuleProvider("google.yaml"),
 
-  //  "GitHub":
-   //   createRuleProvider("github.yaml"),
+   "GitHub":
+     createRuleProvider("github.yaml"),
 
     "Netflix":
       createRuleProvider("netflix.yaml"),
@@ -791,11 +791,11 @@ const main = (config) => {
     "Spotify":
       createRuleProvider("spotify.yaml"),
 
-    //"Steam":
-      //createRuleProvider("steam.yaml"),
+    "Steam":
+      createRuleProvider("steam.yaml"),
 
-   // "Telegram":
-   //   createRuleProvider("telegram.yaml"),
+   "Telegram":
+     createRuleProvider("telegram.yaml"),
 
     "TikTok":
       createRuleProvider("tiktok.yaml"),
@@ -1224,7 +1224,7 @@ if (proxyNames.length > 0) {
     createBusinessGroup("AI"),
     createBusinessGroup("流媒体"),   // 新增
     
-   //createBusinessGroup("Google"),
+   createBusinessGroup("Google"),
 
 
     //createBusinessGroup("YouTube"),
@@ -1374,6 +1374,9 @@ config["proxy-groups"] =
     // --------------------------------------------------------------
 
     "RULE-SET,Google,Google",
+    "RULE-SET,GitHub,Google",
+    "RULE-SET,Steam,Google",
+    "RULE-SET,Telegram,Google",
 
     // --------------------------------------------------------------
     // GitHub
