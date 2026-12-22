@@ -174,7 +174,7 @@ const main = (config) => {
 
     "国内直连": "China.png",
 
-    "AI": "AI.png",
+    "人工智能": "AI.png",
     
     "流媒体": "YouTube.png",
     
@@ -244,7 +244,7 @@ const main = (config) => {
 
     "国内直连": true,
 
-    "AI": true,
+    "人工智能": true,
     
     "流媒体": true,
 
@@ -1223,7 +1223,7 @@ if (proxyNames.length > 0) {
 
   const businessGroups = [
 
-    createBusinessGroup("AI"),
+    createBusinessGroup("人工智能"),
     createBusinessGroup("流媒体"),   // 新增
     createBusinessGroup("国际常用"),
   // createBusinessGroup("Google"),
@@ -1354,7 +1354,7 @@ config["proxy-groups"] =
     // AI
     // --------------------------------------------------------------
 
-    "RULE-SET,AI,AI",
+    "RULE-SET,AI,人工智能",
 
 
     // 流媒体（统一走一个策略）
