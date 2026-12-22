@@ -770,8 +770,8 @@ const main = (config) => {
     "Google":
       createRuleProvider("google.yaml"),
 
-    "GitHub":
-      createRuleProvider("github.yaml"),
+  //  "GitHub":
+   //   createRuleProvider("github.yaml"),
 
     //"Netflix":
       //createRuleProvider("netflix.yaml"),
@@ -782,8 +782,8 @@ const main = (config) => {
     //"Steam":
       //createRuleProvider("steam.yaml"),
 
-    "Telegram":
-      createRuleProvider("telegram.yaml"),
+   // "Telegram":
+   //   createRuleProvider("telegram.yaml"),
 
     "TikTok":
       createRuleProvider("tiktok.yaml"),
@@ -794,8 +794,8 @@ const main = (config) => {
     //"Microsoft":
       //createRuleProvider("microsoft.yaml"),
 
-    "NetworkTest":
-      createRuleProvider("network-test.yaml")
+   // "NetworkTest":
+  //    createRuleProvider("network-test.yaml")
 
   };
 
@@ -1187,9 +1187,12 @@ const main = (config) => {
 
     createBusinessGroup("AI"),
 
+    createBusinessGroup("Google"),
+
+
     createBusinessGroup("YouTube"),
 
-    createBusinessGroup("Google"),
+    
 
   //  createBusinessGroup("GitHub"),
 
