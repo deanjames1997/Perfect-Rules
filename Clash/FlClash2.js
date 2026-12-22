@@ -1442,7 +1442,7 @@ config["proxy-groups"] =
 "DOMAIN-SUFFIX,browserleaks.com,一键代理",
 "DOMAIN-SUFFIX,ip.sb,一键代理",
 "DOMAIN-SUFFIX,ifconfig.me,一键代理",
-
+"DOMAIN-SUFFIX,ipinfo.io,一键代理",
     // --------------------------------------------------------------
     // Private
     // --------------------------------------------------------------
