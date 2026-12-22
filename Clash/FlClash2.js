@@ -803,8 +803,8 @@ const main = (config) => {
     "Apple":
       createRuleProvider("apple.yaml"),
 
-    //"Microsoft":
-      //createRuleProvider("microsoft.yaml"),
+    "Microsoft":
+      createRuleProvider("microsoft.yaml"),
 
    // "NetworkTest":
   //    createRuleProvider("network-test.yaml")
@@ -1377,7 +1377,8 @@ config["proxy-groups"] =
     "RULE-SET,GitHub,Google",
     "RULE-SET,Steam,Google",
     "RULE-SET,Telegram,Google",
-
+    "RULE-SET,Microsoft,Google",
+    "RULE-SET,Apple,Google",
     // --------------------------------------------------------------
     // GitHub
     // --------------------------------------------------------------
