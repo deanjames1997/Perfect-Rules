@@ -175,7 +175,9 @@ const main = (config) => {
     "国内直连": "China.png",
 
     "AI": "AI.png",
-
+    
+    "流媒体": "YouTube.png",
+    
     "YouTube": "YouTube.png",
 
     "Google": "Google.png",
@@ -241,7 +243,9 @@ const main = (config) => {
     "国内直连": true,
 
     "AI": true,
-
+    
+    "流媒体": true,
+    
     "YouTube": true,
 
     "Google": true,
@@ -765,20 +769,23 @@ const main = (config) => {
     "AI":
       createRuleProvider("ai.yaml"),
 
-    //"YouTube":
-     // createRuleProvider("youtube.yaml"),
+    "YouTube":
+      createRuleProvider("youtube.yaml"),
+    
+    "Disney":
+      createRuleProvider("disney.yaml"),
 
-    //"Google":
-     // createRuleProvider("google.yaml"),
+   // "Google":
+    //  createRuleProvider("google.yaml"),
 
   //  "GitHub":
    //   createRuleProvider("github.yaml"),
 
-    //"Netflix":
-      //createRuleProvider("netflix.yaml"),
+    "Netflix":
+      createRuleProvider("netflix.yaml"),
 
-    //"Spotify":
-      //createRuleProvider("spotify.yaml"),
+    "Spotify":
+      createRuleProvider("spotify.yaml"),
 
     //"Steam":
       //createRuleProvider("steam.yaml"),
@@ -786,11 +793,11 @@ const main = (config) => {
    // "Telegram":
    //   createRuleProvider("telegram.yaml"),
 
-    //"TikTok":
-     // createRuleProvider("tiktok.yaml"),
+    "TikTok":
+      createRuleProvider("tiktok.yaml"),
 
-    //"Apple":
-      //createRuleProvider("apple.yaml"),
+    "Apple":
+      createRuleProvider("apple.yaml"),
 
     //"Microsoft":
       //createRuleProvider("microsoft.yaml"),
@@ -1187,7 +1194,8 @@ const main = (config) => {
   const businessGroups = [
 
     createBusinessGroup("AI"),
-
+    createBusinessGroup("流媒体"),   // 新增
+    
    //createBusinessGroup("Google"),
 
 
@@ -1318,6 +1326,13 @@ config["proxy-groups"] =
     "RULE-SET,AI,AI",
 
 
+    // 流媒体（统一走一个策略）
+    "RULE-SET,YouTube,流媒体",
+    "RULE-SET,Netflix,流媒体",
+    "RULE-SET,Disney,流媒体",
+    "RULE-SET,TikTok,流媒体",
+    "RULE-SET,Spotify,流媒体",
+    
     // --------------------------------------------------------------
     // YouTube
     // --------------------------------------------------------------
