@@ -247,6 +247,8 @@ const main = (config) => {
     "AI": true,
     
     "流媒体": true,
+
+    "国际常用": true,
     
     "YouTube": true,
 
@@ -1223,8 +1225,8 @@ if (proxyNames.length > 0) {
 
     createBusinessGroup("AI"),
     createBusinessGroup("流媒体"),   // 新增
-    
-   createBusinessGroup("Google"),
+    createBusinessGroup("国际常用"),
+  // createBusinessGroup("Google"),
 
 
     //createBusinessGroup("YouTube"),
@@ -1373,12 +1375,12 @@ config["proxy-groups"] =
     // Google
     // --------------------------------------------------------------
 
-    "RULE-SET,Google,Google",
-    "RULE-SET,GitHub,Google",
-    "RULE-SET,Steam,Google",
-    "RULE-SET,Telegram,Google",
-    "RULE-SET,Microsoft,Google",
-    "RULE-SET,Apple,Google",
+    "RULE-SET,Google,国际常用",
+    "RULE-SET,GitHub,国际常用",
+    "RULE-SET,Steam,国际常用",
+    "RULE-SET,Telegram,国际常用",
+    "RULE-SET,Microsoft,国际常用",
+    "RULE-SET,Apple,国际常用",
     // --------------------------------------------------------------
     // GitHub
     // --------------------------------------------------------------
