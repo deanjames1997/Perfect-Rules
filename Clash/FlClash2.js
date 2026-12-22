@@ -1296,7 +1296,7 @@ config["proxy-groups"] =
     .concat(businessGroups)         // 服务组
     .concat(regionGroups)           // 地区组
     .concat([domesticDirectGroup])  // 国内直连
-    // .concat(finalPreservedGroups)   // 原来的前三个机场组放到最后 ================================================================
+    .concat(finalPreservedGroups)   // 原来的前三个机场组放到最后 ================================================================
   ;  
   // 30. Routing rules
   //
