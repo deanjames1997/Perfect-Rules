@@ -215,7 +215,9 @@ const main = (config) => {
     "加拿大": "Other.png",
 
     "英国": "Other.png",
-
+    
+    "全部地区": "Other.png", 
+    
     "其他地区": "Other.png"
 
   };
@@ -284,6 +286,8 @@ const main = (config) => {
 
     "英国": true,
 
+    "全部地区": true,
+    
     "其他地区": true
 
   };
@@ -1089,6 +1093,30 @@ const main = (config) => {
 
   });
 
+
+  // ---------- 全部地区：所有节点自动测速 ----------
+if (proxyNames.length > 0) {
+  const allRegionGroup = {
+    "name": "全部地区",
+    "type": "url-test",
+    "proxies": proxyNames.slice(),   // 机场全部节点
+    "url": "https://www.gstatic.com/generate_204",
+    "interval": 300,                 // 每 5 分钟测一次
+    "timeout": 5000,
+    "tolerance": 50,                 // 延迟差 < 50ms 不切换，减少抖动
+    "lazy": true,
+    "max-failed-times": 3,
+    "expected-status": 204
+  };
+
+  const allIcon = getGroupIcon("全部地区");
+  if (allIcon) {
+    allRegionGroup["icon"] = allIcon;
+  }
+
+  // 放在地区组最前面，方便在「一键代理 / AI / 流媒体」里选到
+  regionGroups.unshift(allRegionGroup);
+}
 
   const availableRegions =
     regionGroups.map((group) => {
