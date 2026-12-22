@@ -779,8 +779,8 @@ const main = (config) => {
     "Disney":
       createRuleProvider("disney.yaml"),
 
-   // "Google":
-    //  createRuleProvider("google.yaml"),
+    "Google":
+      createRuleProvider("google.yaml"),
 
   //  "GitHub":
    //   createRuleProvider("github.yaml"),
@@ -1373,8 +1373,7 @@ config["proxy-groups"] =
     // Google
     // --------------------------------------------------------------
 
-    //"RULE-SET,Google,Google",
-
+    "RULE-SET,Google,Google",
 
     // --------------------------------------------------------------
     // GitHub
