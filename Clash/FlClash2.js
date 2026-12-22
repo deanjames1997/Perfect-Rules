@@ -1143,7 +1143,15 @@ const main = (config) => {
   //    availableRegions.concat([
    //     "国内直连"
    //   ])
-    "proxies": availableRegions.slice()   // 只有香港/日本/美国等，不含「国内直连」
+    // "proxies": availableRegions.slice()   // 只有香港/日本/美国等，不含「国内直连」
+
+    // 只有香港/日本/美国等，不含「国内直连」，增加 机场的自动选择
+    "proxies": [
+        finalPreservedGroups
+        .filter(group => isAutoSelectGroup(group.name))
+        .map(group => group.name),
+        availableRegions
+    ]
   };
 
 
@@ -1175,7 +1183,15 @@ const main = (config) => {
       //  availableRegions.concat([
       //    "国内直连"
       //  ])
-      "proxies": availableRegions.slice()   // 只有香港/日本/美国等，不含「国内直连」
+      // "proxies": availableRegions.slice()   // 只有香港/日本/美国等，不含「国内直连」
+
+    // 只有香港/日本/美国等，不含「国内直连」，增加 机场的自动选择
+      "proxies": [
+          finalPreservedGroups
+          .filter(group => isAutoSelectGroup(group.name))
+          .map(group => group.name),
+          availableRegions
+      ]
     };
 
 
