@@ -1150,7 +1150,7 @@ const main = (config) => {
         finalPreservedGroups
         .filter(group => isAutoSelectGroup(group.name))
         .map(group => group.name),
-        availableRegions
+        availableRegions.slice()
     ]
   };
 
@@ -1190,7 +1190,7 @@ const main = (config) => {
           finalPreservedGroups
           .filter(group => isAutoSelectGroup(group.name))
           .map(group => group.name),
-          availableRegions
+          availableRegions.slice()
       ]
     };
 
