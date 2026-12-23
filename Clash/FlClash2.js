@@ -165,7 +165,8 @@ const main = (config) => {
   // ================================================================
 
   const iconBaseURL =
-    "https://cdn.jsdelivr.net/gh/n0de-sudo/Perfect-Rules@main/Clash/icons/";
+    // "https://cdn.jsdelivr.net/gh/n0de-sudo/Perfect-Rules@main/Clash/icons/";
+    "https://cdn.jsdelivr.net/gh/deanjames1997/Perfect-Rules@main/Clash/icons/";
 
 
   const groupIcons = {
@@ -177,28 +178,28 @@ const main = (config) => {
     "人工智能": "AI.png",
     
     "流媒体": "YouTube.png",
-    
-    "YouTube": "YouTube.png",
 
     "国际常用": "Google.png",
+    
+    // "YouTube": "YouTube.png",
 
-    "GitHub": "GitHub.png",
+    // "GitHub": "GitHub.png",
 
-    "网络检测": "Network-test.png",
+    // "网络检测": "Network-test.png",
 
-    "Netflix": "Netflix.png",
+    // "Netflix": "Netflix.png",
 
-    "Spotify": "Spotify.png",
+    // "Spotify": "Spotify.png",
 
-    "Steam": "Steam.png",
+    // "Steam": "Steam.png",
 
-    "Telegram": "Telegram.png",
+    // "Telegram": "Telegram.png",
 
-    "TikTok": "TikTok.png",
+    // "TikTok": "TikTok.png",
 
-    "Apple": "Apple.png",
+    // "Apple": "Apple.png",
 
-    "Microsoft": "Microsoft.png",
+    // "Microsoft": "Microsoft.png",
 
     "香港": "Hong_Kong.png",
 
@@ -212,9 +213,9 @@ const main = (config) => {
 
     "美国": "United_States.png",
 
-    "加拿大": "Other.png",
+    // "加拿大": "Other.png",
 
-    "英国": "Other.png",
+    // "英国": "Other.png",
         
     "其他地区": "Other.png"
 
