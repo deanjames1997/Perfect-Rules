@@ -177,7 +177,7 @@ const main = (config) => {
 
     "人工智能": "AI.png",
     
-    "流媒体": "media.png",
+    "流媒体": "Media.png",
 
     "国际常用": "Internet.png",
     
