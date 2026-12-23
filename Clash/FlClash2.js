@@ -734,6 +734,7 @@ const main = (config) => {
        } else {
            finalNonAutoSelectGroups.push(group);
        }
+    }
   }
 
 
