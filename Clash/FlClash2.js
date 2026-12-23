@@ -179,7 +179,7 @@ const main = (config) => {
     
     "流媒体": "Media.png",
 
-    "国际常用": "Internet.png",
+    "国际常用": "Internet_v1.png",
     
     // "YouTube": "YouTube.png",
 
