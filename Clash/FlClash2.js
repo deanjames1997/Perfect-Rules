@@ -710,24 +710,17 @@ const main = (config) => {
   // 18. Remove managed groups from preserved groups
   // ================================================================
 
-  const finalPreservedGroups = [];
+  // const finalPreservedGroups = [];
   const autoSelectGroups = [];
   const finalAutoSelectGroups = [];
   const finalNonAutoSelectGroups = [];
   preservedGroups.forEach((group) => {
-
     if (
-
       group &&
-
       group.name &&
-
       !managedGroups[group.name]
-
     ) {
-
-      finalPreservedGroups.push(group);
-
+      // finalPreservedGroups.push(group);
        if (isAutoSelectGroup(group.name)) {
            autoSelectGroups.push(group.name);
            finalAutoSelectGroups.push(group);
