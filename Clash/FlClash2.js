@@ -248,27 +248,27 @@ const main = (config) => {
 
     "国际常用": true,
     
-    "YouTube": true,
+    // "YouTube": true,
 
-    "Google": true,
+    // "Google": true,
 
-    "GitHub": true,
+    // "GitHub": true,
 
-    "网络检测": true,
+    // "网络检测": true,
 
-    "Netflix": true,
+    // "Netflix": true,
 
-    "Spotify": true,
+    // "Spotify": true,
 
-    "Steam": true,
+    // "Steam": true,
 
-    "Telegram": true,
+    // "Telegram": true,
 
-    "TikTok": true,
+    // "TikTok": true,
 
-    "Apple": true,
+    // "Apple": true,
 
-    "Microsoft": true,
+    // "Microsoft": true,
 
     "香港": true,
 
@@ -282,9 +282,9 @@ const main = (config) => {
 
     "美国": true,
 
-    "加拿大": true,
+    // "加拿大": true,
 
-    "英国": true,
+    // "英国": true,
     
     "其他地区": true
 
@@ -865,6 +865,8 @@ const main = (config) => {
     "新加坡": [
 
       /新加坡/i,
+      /狮城/i,
+      /獅城/i,
       /\bSG\b/i,
       /SIN/i,
       /XSP/i,
@@ -1297,8 +1299,8 @@ config["proxy-groups"] =
   [mainSelector]                    // 一键代理 放第一
     .concat(businessGroups)         // 服务组
     .concat(regionGroups)           // 地区组
-    .concat(finalPreservedGroups)   // 原来的前三个机场组放到最后
-.concat([domesticDirectGroup])  // 国内直连 ================================================================
+    .concat(finalPreservedGroups)   // 原来的机场组放到最后
+    .concat([domesticDirectGroup])  // 国内直连 ================================================================
   ;  
   // 30. Routing rules
   //
