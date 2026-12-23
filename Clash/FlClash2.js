@@ -177,9 +177,9 @@ const main = (config) => {
 
     "人工智能": "AI.png",
     
-    "流媒体": "YouTube.png",
+    "流媒体": "media.png",
 
-    "国际常用": "Google.png",
+    "国际常用": "Internet.png",
     
     // "YouTube": "YouTube.png",
 
