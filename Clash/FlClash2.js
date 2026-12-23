@@ -663,7 +663,7 @@ const main = (config) => {
   // 17. Convert airport Auto-Select groups to URL-Test
   // ================================================================
 
-  const autoSelectGroups = [];
+  
   
   preservedGroups.forEach((group) => {
 
@@ -702,8 +702,6 @@ const main = (config) => {
 
     delete group["strategy"];
 
-    
-    autoSelectGroups.push(group.name);
 
   });
 
@@ -713,8 +711,9 @@ const main = (config) => {
   // ================================================================
 
   const finalPreservedGroups = [];
-
-
+  const autoSelectGroups = [];
+  const finalAutoSelectGroups = [];
+  const finalNonAutoSelectGroups = [];
   preservedGroups.forEach((group) => {
 
     if (
@@ -729,9 +728,13 @@ const main = (config) => {
 
       finalPreservedGroups.push(group);
 
-    }
-
-  });
+       if (isAutoSelectGroup(group.name)) {
+           autoSelectGroups.push(group.name);
+           finalAutoSelectGroups.push(group);
+       } else {
+           finalNonAutoSelectGroups.push(group);
+       }
+  }
 
 
   // ================================================================
@@ -1291,6 +1294,7 @@ const main = (config) => {
 
 
   //
+
 // ================================================================
 // 29. Final proxy-group architecture
 // ================================================================
@@ -1298,8 +1302,9 @@ const main = (config) => {
 config["proxy-groups"] =
   [mainSelector]                    // 一键代理 放第一
     .concat(businessGroups)         // 服务组
+    .concat(finalAutoSelectGroups)  // 只包含自动选择
     .concat(regionGroups)           // 地区组
-    .concat(finalPreservedGroups)   // 原来的机场组放到最后
+    .concat(finalNonAutoSelectGroups)   // 原来的机场组放到最后
     .concat([domesticDirectGroup])  // 国内直连 ================================================================
   ;  
   // 30. Routing rules
