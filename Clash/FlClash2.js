@@ -711,22 +711,22 @@ const main = (config) => {
   // 18. Remove managed groups from preserved groups
   // ================================================================
 
-  // const finalPreservedGroups = [];
+  const finalPreservedGroups = [];
   const autoSelectGroups = [];
-  const finalAutoSelectGroups = [];
-  const finalNonAutoSelectGroups = [];
+  //const finalAutoSelectGroups = [];
+  //const finalNonAutoSelectGroups = [];
   preservedGroups.forEach((group) => {
     if (
       group &&
       group.name &&
       !managedGroups[group.name]
     ) {
-      // finalPreservedGroups.push(group);
+       finalPreservedGroups.push(group);
        if (isAutoSelectGroup(group.name)) {
            autoSelectGroups.push(group.name);
-           finalAutoSelectGroups.push(group);
-       } else {
-           finalNonAutoSelectGroups.push(group);
+           //finalAutoSelectGroups.push(group);
+       //} else {
+           //finalNonAutoSelectGroups.push(group);
        }
     }
   });
@@ -1297,9 +1297,10 @@ const main = (config) => {
 config["proxy-groups"] =
   [mainSelector]                    // 一键代理 放第一
     .concat(businessGroups)         // 服务组
-    .concat(finalAutoSelectGroups)  // 只包含自动选择
+   // .concat(finalAutoSelectGroups)  // 只包含自动选择
     .concat(regionGroups)           // 地区组
-    .concat(finalNonAutoSelectGroups)   // 原来的机场组放到最后
+    .concat(finalPreservedGroups)
+    //.concat(finalNonAutoSelectGroups)   // 原来的机场组放到最后
     .concat([domesticDirectGroup])  // 国内直连 ================================================================
   ;  
   // 30. Routing rules
